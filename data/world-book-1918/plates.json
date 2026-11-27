@@ -1,0 +1,2209 @@
+{
+  "plates": [
+    {
+      "key": "africa",
+      "article": "AFRICA",
+      "volume": 1,
+      "leaf": 102,
+      "folio": 76,
+      "file": "plates/v1-n102.jpg",
+      "caption": "SOMALILAND FAMILY"
+    },
+    {
+      "key": "africa",
+      "article": "AFRICA",
+      "volume": 1,
+      "leaf": 106,
+      "folio": 79,
+      "file": "plates/v1-n106.jpg",
+      "caption": "AFRICA'S MOST NOTABLE ANIMALS"
+    },
+    {
+      "key": "africa",
+      "article": "AFRICA",
+      "volume": 1,
+      "leaf": 108,
+      "folio": 80,
+      "file": "plates/v1-n108.jpg",
+      "caption": "PHYSICAL MAP OF AFRICA"
+    },
+    {
+      "key": "africa",
+      "article": "AFRICA",
+      "volume": 1,
+      "leaf": 109,
+      "folio": 80,
+      "file": "plates/v1-n109.jpg",
+      "caption": "ECONOMIC MAP OF AFRICA"
+    },
+    {
+      "key": "africa",
+      "article": "AFRICA",
+      "volume": 1,
+      "leaf": 110,
+      "folio": 80,
+      "file": "plates/v1-n110.jpg",
+      "caption": "VEGETATION MAP OF AFRICA"
+    },
+    {
+      "key": "africa",
+      "article": "AFRICA",
+      "volume": 1,
+      "leaf": 111,
+      "folio": 80,
+      "file": "plates/v1-n111.jpg",
+      "caption": "POPULATION MAP OF AFRICA"
+    },
+    {
+      "key": "africa",
+      "article": "AFRICA",
+      "volume": 1,
+      "leaf": 113,
+      "folio": 80,
+      "file": "plates/v1-n113.jpg",
+      "caption": "POLITICAL MAP OF AFRICA"
+    },
+    {
+      "key": "africa",
+      "article": "AFRICA",
+      "volume": 1,
+      "leaf": 115,
+      "folio": 82,
+      "file": "plates/v1-n115.jpg",
+      "caption": "NORTH AFRICAN CIVILIZATION"
+    },
+    {
+      "key": "africa",
+      "article": "AFRICA",
+      "volume": 1,
+      "leaf": 116,
+      "folio": 83,
+      "file": "plates/v1-n116.jpg",
+      "caption": "AMONG NATIVE AFRICAN TRIBES"
+    },
+    {
+      "key": "agriculture",
+      "article": "AGRICULTURE",
+      "volume": 1,
+      "leaf": 126,
+      "folio": 93,
+      "file": "plates/v1-n126.jpg",
+      "caption": "THE FARMER FEEDS THEM ALL"
+    },
+    {
+      "key": "agriculture",
+      "article": "AGRICULTURE",
+      "volume": 1,
+      "leaf": 130,
+      "folio": 96,
+      "file": "plates/v1-n130.jpg",
+      "caption": "THE OLD AND THE NEW"
+    },
+    {
+      "key": "alabama",
+      "article": "ALABAMA",
+      "volume": 1,
+      "leaf": 162,
+      "folio": 127,
+      "file": "plates/v1-n162.jpg",
+      "caption": "ALABAMA"
+    },
+    {
+      "key": "alaska",
+      "article": "ALAS'KA",
+      "volume": 1,
+      "leaf": 171,
+      "folio": 134,
+      "file": "plates/v1-n171.jpg",
+      "caption": "Map of Alaska"
+    },
+    {
+      "key": "alaska",
+      "article": "ALAS'KA",
+      "volume": 1,
+      "leaf": 176,
+      "folio": 138,
+      "file": "plates/v1-n176.jpg",
+      "caption": "A SMILING GARDEN IN ALASKA"
+    },
+    {
+      "key": "alberta",
+      "article": "ALBER'TA",
+      "volume": 1,
+      "leaf": 196,
+      "folio": 157,
+      "file": "plates/v1-n196.jpg",
+      "caption": "ALBERTA"
+    },
+    {
+      "key": "animal",
+      "article": "ANIMAL",
+      "volume": 1,
+      "leaf": 300,
+      "folio": 260,
+      "file": "plates/v1-n300.jpg",
+      "caption": "ANIMALS, FROM NORTH TO SOUTH"
+    },
+    {
+      "key": "apple",
+      "article": "APPLE",
+      "volume": 1,
+      "leaf": 338,
+      "folio": 296,
+      "file": "plates/v1-n338.jpg",
+      "caption": "APPLE TREES IN BLOOM"
+    },
+    {
+      "key": "aqueduct",
+      "article": "AQUEDUCT",
+      "volume": 1,
+      "leaf": 350,
+      "folio": 306,
+      "file": "plates/v1-n350.jpg",
+      "caption": "CROTON AQUEDUCT"
+    },
+    {
+      "key": "aqueduct",
+      "article": "AQUEDUCT",
+      "volume": 1,
+      "leaf": 351,
+      "folio": 306,
+      "file": "plates/v1-n351.jpg",
+      "caption": "CROTON AQUEDUCT"
+    },
+    {
+      "key": "argentina",
+      "article": "ARGENTINA",
+      "volume": 1,
+      "leaf": 382,
+      "folio": 337,
+      "file": "plates/v1-n382.jpg",
+      "caption": "ARGENTINA"
+    },
+    {
+      "key": "arizona",
+      "article": "ARIZONA",
+      "volume": 1,
+      "leaf": 404,
+      "folio": 359,
+      "file": "plates/v1-n404.jpg",
+      "caption": "ARIZONA"
+    },
+    {
+      "key": "arthurchesteralan18301886",
+      "article": "ARTHUR, Chester Alan (1830-1886)",
+      "volume": 1,
+      "leaf": 440,
+      "folio": 395,
+      "file": "plates/v1-n440.jpg",
+      "caption": "ADMINISTRATION OF ARTHUR 1881-1885"
+    },
+    {
+      "key": "artillery",
+      "article": "ARTILLERY",
+      "volume": 1,
+      "leaf": 448,
+      "folio": 402,
+      "file": "plates/v1-n448.jpg",
+      "caption": "IT SHOOTS SIXTEEN MILES"
+    },
+    {
+      "key": "artillery",
+      "article": "ARTILLERY",
+      "volume": 1,
+      "leaf": 452,
+      "folio": 405,
+      "file": "plates/v1-n452.jpg",
+      "caption": "MODERN ARTILLERY"
+    },
+    {
+      "key": "asia",
+      "article": "ASIA",
+      "volume": 1,
+      "leaf": 464,
+      "folio": 416,
+      "file": "plates/v1-n464.jpg",
+      "caption": "PHYSICAL MAP OF ASIA"
+    },
+    {
+      "key": "asia",
+      "article": "ASIA",
+      "volume": 1,
+      "leaf": 465,
+      "folio": 416,
+      "file": "plates/v1-n465.jpg",
+      "caption": "ECONOMIC MAP OF ASIA"
+    },
+    {
+      "key": "asia",
+      "article": "ASIA",
+      "volume": 1,
+      "leaf": 466,
+      "folio": 416,
+      "file": "plates/v1-n466.jpg",
+      "caption": "VEGETATION MAP OF ASIA"
+    },
+    {
+      "key": "asia",
+      "article": "ASIA",
+      "volume": 1,
+      "leaf": 467,
+      "folio": 416,
+      "file": "plates/v1-n467.jpg",
+      "caption": "POPULATION MAP OF ASIA"
+    },
+    {
+      "key": "asia",
+      "article": "ASIA",
+      "volume": 1,
+      "leaf": 469,
+      "folio": 416,
+      "file": "plates/v1-n469.jpg",
+      "caption": "POLITICAL MAP OF ASIA"
+    },
+    {
+      "key": "asia",
+      "article": "ASIA",
+      "volume": 1,
+      "leaf": 470,
+      "folio": 417,
+      "file": "plates/v1-n470.jpg",
+      "caption": "EVERY-DAY LIFE IN ASIA"
+    },
+    {
+      "key": "asia",
+      "article": "ASIA",
+      "volume": 1,
+      "leaf": 472,
+      "folio": 419,
+      "file": "plates/v1-n472.jpg",
+      "caption": "IMPORTANT ANIMALS OF ASIA"
+    },
+    {
+      "key": "asphalt",
+      "article": "ASPHALT",
+      "volume": 1,
+      "leaf": 480,
+      "folio": 426,
+      "file": "plates/v1-n480.jpg",
+      "caption": "TRINIDAD ASPHALT LAKE"
+    },
+    {
+      "key": "asphalt",
+      "article": "ASPHALT",
+      "volume": 1,
+      "leaf": 481,
+      "folio": 426,
+      "file": "plates/v1-n481.jpg",
+      "caption": "TRINIDAD ASPHALT LAKE"
+    },
+    {
+      "key": "astronomy",
+      "article": "ASTRONOMY",
+      "volume": 1,
+      "leaf": 499,
+      "folio": 444,
+      "file": "plates/v1-n499.jpg",
+      "caption": "THE HEAVENS IN SPRING AND SUMMER"
+    },
+    {
+      "key": "astronomy",
+      "article": "ASTRONOMY",
+      "volume": 1,
+      "leaf": 500,
+      "folio": 445,
+      "file": "plates/v1-n500.jpg",
+      "caption": "THE HEAVENS IN AUTUMN AND WINTER"
+    },
+    {
+      "key": "australia",
+      "article": "AUSTRALIA",
+      "volume": 1,
+      "leaf": 542,
+      "folio": 487,
+      "file": "plates/v1-n542.jpg",
+      "caption": "SOME AUSTRALIAN ANIMALS"
+    },
+    {
+      "key": "australia",
+      "article": "AUSTRALIA",
+      "volume": 1,
+      "leaf": 545,
+      "folio": 488,
+      "file": "plates/v1-n545.jpg",
+      "caption": "Map of Australia"
+    },
+    {
+      "key": "austriahungary",
+      "article": "AUSTRIA-HUNGARY",
+      "volume": 1,
+      "leaf": 562,
+      "folio": 503,
+      "file": "plates/v1-n562.jpg",
+      "caption": "AUSTRIA-HUNGARY"
+    },
+    {
+      "key": "banana",
+      "article": "BANANA",
+      "volume": 1,
+      "leaf": 628,
+      "folio": 568,
+      "file": "plates/v1-n628.jpg",
+      "caption": "HOW BANANAS GROW"
+    },
+    {
+      "key": "banana",
+      "article": "BANANA",
+      "volume": 1,
+      "leaf": 629,
+      "folio": 568,
+      "file": "plates/v1-n629.jpg",
+      "caption": "THE BANANA INDUSTRY"
+    },
+    {
+      "key": "belgium",
+      "article": "BELGIUM",
+      "volume": 1,
+      "leaf": 730,
+      "folio": 669,
+      "file": "plates/v1-n730.jpg",
+      "caption": "BELGIUM"
+    },
+    {
+      "key": "benedict",
+      "article": "BENEDICT",
+      "volume": 1,
+      "leaf": 746,
+      "folio": 684,
+      "file": "plates/v1-n746.jpg",
+      "caption": "ELECTION OF POPE BENEDICT XV"
+    },
+    {
+      "key": "bird",
+      "article": "BIRD",
+      "volume": 1,
+      "leaf": 793,
+      "folio": 728,
+      "file": "plates/v1-n793.jpg",
+      "caption": "BIRDS, FROM NORTH TO SOUTH"
+    },
+    {
+      "key": "bird",
+      "article": "BIRD",
+      "volume": 1,
+      "leaf": 803,
+      "folio": 737,
+      "file": "plates/v1-n803.jpg",
+      "caption": "FOR OUR BIRD NEIGHBORS"
+    },
+    {
+      "key": "bird",
+      "article": "BIRD",
+      "volume": 1,
+      "leaf": 804,
+      "folio": 737,
+      "file": "plates/v1-n804.jpg",
+      "caption": "HOMES FOR BIRD FRIENDS"
+    },
+    {
+      "key": "bird",
+      "article": "BIRD",
+      "volume": 1,
+      "leaf": 806,
+      "folio": 739,
+      "file": "plates/v1-n806.jpg",
+      "caption": "HOMES FOR BIRD FRIENDS: HOW TO MAKE A BIRD HOUSE"
+    },
+    {
+      "key": "bonheurrosa18221899",
+      "article": "BONHEUR, Rosa (1822-1899)",
+      "volume": 2,
+      "leaf": 50,
+      "folio": 810,
+      "file": "plates/v2-n50.jpg",
+      "caption": "THE SHEPHERD OF THE PYRENEES"
+    },
+    {
+      "key": "boysandgirlsclubs",
+      "article": "BOYS' AND GIRLS' CLUBS",
+      "volume": 2,
+      "leaf": 122,
+      "folio": 880,
+      "file": "plates/v2-n122.jpg",
+      "caption": "BOYS' AND GIRLS' CLUBS"
+    },
+    {
+      "key": "boysandgirlsclubs",
+      "article": "BOYS' AND GIRLS' CLUBS",
+      "volume": 2,
+      "leaf": 123,
+      "folio": 880,
+      "file": "plates/v2-n123.jpg",
+      "caption": "A CLASS IN HOME CANNING"
+    },
+    {
+      "key": "brazilunitedstatesof",
+      "article": "BRAZIL, United States of",
+      "volume": 2,
+      "leaf": 144,
+      "folio": 901,
+      "file": "plates/v2-n144.jpg",
+      "caption": "BRAZIL"
+    },
+    {
+      "key": "breton",
+      "article": "BRETON",
+      "volume": 2,
+      "leaf": 160,
+      "folio": 916,
+      "file": "plates/v2-n160.jpg",
+      "caption": "THE SONG OF THE LARK"
+    },
+    {
+      "key": "britishcolumbia",
+      "article": "BRITISH COLUMBIA",
+      "volume": 2,
+      "leaf": 184,
+      "folio": 939,
+      "file": "plates/v2-n184.jpg",
+      "caption": "BRITISH COLUMBIA"
+    },
+    {
+      "key": "butterfly",
+      "article": "BUTTERFLY",
+      "volume": 2,
+      "leaf": 268,
+      "folio": 1022,
+      "file": "plates/v2-n268.jpg",
+      "caption": "BUTTERFLIES"
+    },
+    {
+      "key": "caesarcaiusjulius10044bc",
+      "article": "CAESAR, Caius Julius (100-44 b.c.)",
+      "volume": 2,
+      "leaf": 290,
+      "folio": 1042,
+      "file": "plates/v2-n290.jpg",
+      "caption": "THE DEATH OF CAESAR"
+    },
+    {
+      "key": "california",
+      "article": "CALIFORNIA",
+      "volume": 2,
+      "leaf": 314,
+      "folio": 1065,
+      "file": "plates/v2-n314.jpg",
+      "caption": "CALIFORNIA"
+    },
+    {
+      "key": "california",
+      "article": "CALIFORNIA",
+      "volume": 2,
+      "leaf": 318,
+      "folio": 1068,
+      "file": "plates/v2-n318.jpg",
+      "caption": "BEAUTIFUL CALIFORNIA"
+    },
+    {
+      "key": "canadadominionof",
+      "article": "CANADA, Dominion of",
+      "volume": 2,
+      "leaf": 346,
+      "folio": 1095,
+      "file": "plates/v2-n346.jpg",
+      "caption": "IN THE CANADIAN ROCKIES"
+    },
+    {
+      "key": "canadadominionof",
+      "article": "CANADA, Dominion of",
+      "volume": 2,
+      "leaf": 349,
+      "folio": 1096,
+      "file": "plates/v2-n349.jpg",
+      "caption": "Map of Canada and Newfoundland"
+    },
+    {
+      "key": "canadadominionof",
+      "article": "CANADA, Dominion of",
+      "volume": 2,
+      "leaf": 353,
+      "folio": 1098,
+      "file": "plates/v2-n353.jpg",
+      "caption": "CANADA: Average Date of Last Frost in Spring"
+    },
+    {
+      "key": "canadadominionof",
+      "article": "CANADA, Dominion of",
+      "volume": 2,
+      "leaf": 354,
+      "folio": 1099,
+      "file": "plates/v2-n354.jpg",
+      "caption": "CANADA: Average Date of First Frost in Autumn"
+    },
+    {
+      "key": "canadadominionof",
+      "article": "CANADA, Dominion of",
+      "volume": 2,
+      "leaf": 356,
+      "folio": 1101,
+      "file": "plates/v2-n356.jpg",
+      "caption": "SOME ANIMALS OF CANADA"
+    },
+    {
+      "key": "canadadominionof",
+      "article": "CANADA, Dominion of",
+      "volume": 2,
+      "leaf": 360,
+      "folio": 1105,
+      "file": "plates/v2-n360.jpg",
+      "caption": "CANADA: Normal Annual Precipitation"
+    },
+    {
+      "key": "cattle",
+      "article": "CATTLE",
+      "volume": 2,
+      "leaf": 492,
+      "folio": 1236,
+      "file": "plates/v2-n492.jpg",
+      "caption": "MODEL COW BARN"
+    },
+    {
+      "key": "china",
+      "article": "CHINA",
+      "volume": 2,
+      "leaf": 604,
+      "folio": 1346,
+      "file": "plates/v2-n604.jpg",
+      "caption": "BRIDAL ARRAY"
+    },
+    {
+      "key": "chivalry",
+      "article": "CHIVALRY",
+      "volume": 2,
+      "leaf": 618,
+      "folio": 1359,
+      "file": "plates/v2-n618.jpg",
+      "caption": "CHIVALRY AND FEUDALISM"
+    },
+    {
+      "key": "christianscience",
+      "article": "CHRISTIAN SCIENCE",
+      "volume": 2,
+      "leaf": 628,
+      "folio": 1368,
+      "file": "plates/v2-n628.jpg",
+      "caption": "CHRISTIAN SCIENCE MOTHER CHURCH"
+    },
+    {
+      "key": "circulationoftheblood",
+      "article": "CIRCULA'TION OF THE BLOOD",
+      "volume": 2,
+      "leaf": 650,
+      "folio": 1388,
+      "file": "plates/v2-n650.jpg",
+      "caption": "CIRCULATION OF THE BLOOD"
+    },
+    {
+      "key": "clevelandstephengrover18371908",
+      "article": "CLEVELAND, [Stephen] Grover (1837-1908)",
+      "volume": 2,
+      "leaf": 684,
+      "folio": 1421,
+      "file": "plates/v2-n684.jpg",
+      "caption": "ADMINISTRATIONS OF CLEVELAND 1885-1889, 1893-1897"
+    },
+    {
+      "key": "coal",
+      "article": "COAL",
+      "volume": 2,
+      "leaf": 708,
+      "folio": 1444,
+      "file": "plates/v2-n708.jpg",
+      "caption": "A MILE UNDERGROUND"
+    },
+    {
+      "key": "color",
+      "article": "COLOR",
+      "volume": 2,
+      "leaf": 749,
+      "folio": 1482,
+      "file": "plates/v2-n749.jpg",
+      "caption": "COLOR CHART"
+    },
+    {
+      "key": "colorado",
+      "article": "COLORADO",
+      "volume": 2,
+      "leaf": 758,
+      "folio": 1491,
+      "file": "plates/v2-n758.jpg",
+      "caption": "COLORADO"
+    },
+    {
+      "key": "connecticut",
+      "article": "CONNECTICUT",
+      "volume": 2,
+      "leaf": 816,
+      "folio": 1549,
+      "file": "plates/v2-n816.jpg",
+      "caption": "CONNECTICUT"
+    },
+    {
+      "key": "constantinople",
+      "article": "CONSTANTINOPLE",
+      "volume": 2,
+      "leaf": 824,
+      "folio": 1556,
+      "file": "plates/v2-n824.jpg",
+      "caption": "THE \"CITY OF CONSTANTINE\""
+    },
+    {
+      "key": "corn",
+      "article": "CORN",
+      "volume": 2,
+      "leaf": 854,
+      "folio": 1584,
+      "file": "plates/v2-n854.jpg",
+      "caption": "CORN"
+    },
+    {
+      "key": "corn",
+      "article": "CORN",
+      "volume": 2,
+      "leaf": 855,
+      "folio": 1584,
+      "file": "plates/v2-n855.jpg",
+      "caption": "MAKING WORK EASIER"
+    },
+    {
+      "key": "corotjeanbaptistecamille17961875",
+      "article": "COROT, Jean Baptiste Camille (1796-1875)",
+      "volume": 2,
+      "leaf": 866,
+      "folio": 1594,
+      "file": "plates/v2-n866.jpg",
+      "caption": "DANCE OF THE NYMPHS"
+    },
+    {
+      "key": "cotton",
+      "article": "COTTON",
+      "volume": 2,
+      "leaf": 882,
+      "folio": 1608,
+      "file": "plates/v2-n882.jpg",
+      "caption": "KING COTTON"
+    },
+    {
+      "key": "cotton",
+      "article": "COTTON",
+      "volume": 2,
+      "leaf": 883,
+      "folio": 1608,
+      "file": "plates/v2-n883.jpg",
+      "caption": "A FORTUNE IN COTTON"
+    },
+    {
+      "key": "crusades",
+      "article": "CRUSADES",
+      "volume": 3,
+      "leaf": 10,
+      "folio": 1651,
+      "file": "plates/v3-n10.jpg",
+      "caption": "THE CRUSADES"
+    },
+    {
+      "key": "desert",
+      "article": "DESERT",
+      "volume": 3,
+      "leaf": 134,
+      "folio": 1774,
+      "file": "plates/v3-n134.jpg",
+      "caption": "THE DESERT"
+    },
+    {
+      "key": "diamond",
+      "article": "DIAMOND",
+      "volume": 3,
+      "leaf": 146,
+      "folio": 1784,
+      "file": "plates/v3-n146.jpg",
+      "caption": "A KIMBERLEY MINE"
+    },
+    {
+      "key": "diamond",
+      "article": "DIAMOND",
+      "volume": 3,
+      "leaf": 147,
+      "folio": 1784,
+      "file": "plates/v3-n147.jpg",
+      "caption": "DIAMOND-BEARING ROCK"
+    },
+    {
+      "key": "diamond",
+      "article": "DIAMOND",
+      "volume": 3,
+      "leaf": 148,
+      "folio": 1784,
+      "file": "plates/v3-n148.jpg",
+      "caption": "DIAMOND SORTERS"
+    },
+    {
+      "key": "diamond",
+      "article": "DIAMOND",
+      "volume": 3,
+      "leaf": 149,
+      "folio": 1784,
+      "file": "plates/v3-n149.jpg",
+      "caption": "A DIAMOND \"COMPOUND\""
+    },
+    {
+      "key": "dolls",
+      "article": "DOLLS",
+      "volume": 3,
+      "leaf": 197,
+      "folio": 1832,
+      "file": "plates/v3-n197.jpg",
+      "caption": "PAPER DOLLS"
+    },
+    {
+      "key": "dolls",
+      "article": "DOLLS",
+      "volume": 3,
+      "leaf": 198,
+      "folio": 1833,
+      "file": "plates/v3-n198.jpg",
+      "caption": "PAPER DOLLS"
+    },
+    {
+      "key": "domesticservice",
+      "article": "DOMESTIC SERVICE",
+      "volume": 3,
+      "leaf": 204,
+      "folio": 1838,
+      "file": "plates/v3-n204.jpg",
+      "caption": "EXAMPLES OF DOMESTIC ART"
+    },
+    {
+      "key": "domesticservice",
+      "article": "DOMESTIC SERVICE",
+      "volume": 3,
+      "leaf": 205,
+      "folio": 1838,
+      "file": "plates/v3-n205.jpg",
+      "caption": "EXAMPLES OF DOMESTIC ART"
+    },
+    {
+      "key": "domesticservice",
+      "article": "DOMESTIC SERVICE",
+      "volume": 3,
+      "leaf": 206,
+      "folio": 1838,
+      "file": "plates/v3-n206.jpg",
+      "caption": "EXAMPLES OF DOMESTIC ART"
+    },
+    {
+      "key": "domesticservice",
+      "article": "DOMESTIC SERVICE",
+      "volume": 3,
+      "leaf": 207,
+      "folio": 1838,
+      "file": "plates/v3-n207.jpg",
+      "caption": "EXAMPLES OF DOMESTIC ART"
+    },
+    {
+      "key": "drama",
+      "article": "DRAMA",
+      "volume": 3,
+      "leaf": 224,
+      "folio": 1854,
+      "file": "plates/v3-n224.jpg",
+      "caption": "MIDSUMMER NIGHTS DREAM"
+    },
+    {
+      "key": "drama",
+      "article": "DRAMA",
+      "volume": 3,
+      "leaf": 225,
+      "folio": 1854,
+      "file": "plates/v3-n225.jpg",
+      "caption": "MIDSUMMER NIGHTS DREAM"
+    },
+    {
+      "key": "dryfarming",
+      "article": "DRY FARMING",
+      "volume": 3,
+      "leaf": 240,
+      "folio": 1869,
+      "file": "plates/v3-n240.jpg",
+      "caption": "DRY-FARMING AREAS"
+    },
+    {
+      "key": "duck",
+      "article": "DUCK",
+      "volume": 3,
+      "leaf": 244,
+      "folio": 1872,
+      "file": "plates/v3-n244.jpg",
+      "caption": "HOME OF THE MALLARD"
+    },
+    {
+      "key": "egypt",
+      "article": "EGYPT",
+      "volume": 3,
+      "leaf": 344,
+      "folio": 1971,
+      "file": "plates/v3-n344.jpg",
+      "caption": "EGYPT"
+    },
+    {
+      "key": "europe",
+      "article": "EUROPE",
+      "volume": 3,
+      "leaf": 467,
+      "folio": 2092,
+      "file": "plates/v3-n467.jpg",
+      "caption": "Map of Europe"
+    },
+    {
+      "key": "europe",
+      "article": "EUROPE",
+      "volume": 3,
+      "leaf": 474,
+      "folio": 2096,
+      "file": "plates/v3-n474.jpg",
+      "caption": "PHYSICAL MAP OF EUROPE"
+    },
+    {
+      "key": "europe",
+      "article": "EUROPE",
+      "volume": 3,
+      "leaf": 475,
+      "folio": 2096,
+      "file": "plates/v3-n475.jpg",
+      "caption": "ECONOMIC MAP OF EUROPE"
+    },
+    {
+      "key": "europe",
+      "article": "EUROPE",
+      "volume": 3,
+      "leaf": 476,
+      "folio": 2096,
+      "file": "plates/v3-n476.jpg",
+      "caption": "VEGETATION MAP OF EUROPE"
+    },
+    {
+      "key": "europe",
+      "article": "EUROPE",
+      "volume": 3,
+      "leaf": 477,
+      "folio": 2096,
+      "file": "plates/v3-n477.jpg",
+      "caption": "POPULATION MAP OF EUROPE"
+    },
+    {
+      "key": "europe",
+      "article": "EUROPE",
+      "volume": 3,
+      "leaf": 479,
+      "folio": 2096,
+      "file": "plates/v3-n479.jpg",
+      "caption": "RACIAL MAP OF EUROPE"
+    },
+    {
+      "key": "flag",
+      "article": "FLAG",
+      "volume": 3,
+      "leaf": 581,
+      "folio": 2196,
+      "file": "plates/v3-n581.jpg",
+      "caption": "FLAGS OF THE TWO AMERICAS"
+    },
+    {
+      "key": "flag",
+      "article": "FLAG",
+      "volume": 3,
+      "leaf": 582,
+      "folio": 2196,
+      "file": "plates/v3-n582.jpg",
+      "caption": "THE FLAGS OF EUROPE"
+    },
+    {
+      "key": "florida",
+      "article": "FLORIDA",
+      "volume": 3,
+      "leaf": 604,
+      "folio": 2217,
+      "file": "plates/v3-n604.jpg",
+      "caption": "FLORIDA"
+    },
+    {
+      "key": "flowers",
+      "article": "FLOWERS",
+      "volume": 3,
+      "leaf": 612,
+      "folio": 2224,
+      "file": "plates/v3-n612.jpg",
+      "caption": "FLOWERS, FROM NORTH TO SOUTH"
+    },
+    {
+      "key": "foodproducts",
+      "article": "FOOD PRODUCTS",
+      "volume": 3,
+      "leaf": 638,
+      "folio": 2248,
+      "file": "plates/v3-n638.jpg",
+      "caption": "APPARATUS FOR CANNING"
+    },
+    {
+      "key": "foodproducts",
+      "article": "FOOD PRODUCTS",
+      "volume": 3,
+      "leaf": 639,
+      "folio": 2248,
+      "file": "plates/v3-n639.jpg",
+      "caption": "A CANNING CLUB MEMBER AT HOME"
+    },
+    {
+      "key": "fruit",
+      "article": "FRUIT",
+      "volume": 3,
+      "leaf": 734,
+      "folio": 2344,
+      "file": "plates/v3-n734.jpg",
+      "caption": "FRUITS THAT GRANDFATHER DID NOT KNOW When a Boy"
+    },
+    {
+      "key": "georgia",
+      "article": "GEORGIA",
+      "volume": 3,
+      "leaf": 848,
+      "folio": 2457,
+      "file": "plates/v3-n848.jpg",
+      "caption": "GEORGIA"
+    },
+    {
+      "key": "germany",
+      "article": "GERMANY",
+      "volume": 3,
+      "leaf": 865,
+      "folio": 2472,
+      "file": "plates/v3-n865.jpg",
+      "caption": "IN GERMANY'S CAPITAL"
+    },
+    {
+      "key": "glaciernationalpark",
+      "article": "GLACIER NATIONAL PARK",
+      "volume": 3,
+      "leaf": 896,
+      "folio": 2502,
+      "file": "plates/v3-n896.jpg",
+      "caption": "IN GLACIER NATIONAL PARK"
+    },
+    {
+      "key": "glaciernationalpark",
+      "article": "GLACIER NATIONAL PARK",
+      "volume": 3,
+      "leaf": 897,
+      "folio": 2502,
+      "file": "plates/v3-n897.jpg",
+      "caption": "IN GLACIER NATIONAL PARK"
+    },
+    {
+      "key": "gladiators",
+      "article": "GLADIATORS",
+      "volume": 3,
+      "leaf": 900,
+      "folio": 2504,
+      "file": "plates/v3-n900.jpg",
+      "caption": "THE GLADIATOR"
+    },
+    {
+      "key": "glass",
+      "article": "GLASS",
+      "volume": 3,
+      "leaf": 906,
+      "folio": 2508,
+      "file": "plates/v3-n906.jpg",
+      "caption": "MAKING PLATE GLASS"
+    },
+    {
+      "key": "gold",
+      "article": "GOLD",
+      "volume": 4,
+      "leaf": 18,
+      "folio": 2522,
+      "file": "plates/v4-n18.jpg",
+      "caption": "IN QUEST OF GOLD"
+    },
+    {
+      "key": "gold",
+      "article": "GOLD",
+      "volume": 4,
+      "leaf": 19,
+      "folio": 2522,
+      "file": "plates/v4-n19.jpg",
+      "caption": "IN SOUTH AFRICA"
+    },
+    {
+      "key": "government",
+      "article": "GOV'ERNMENT",
+      "volume": 4,
+      "leaf": 44,
+      "folio": 2546,
+      "file": "plates/v4-n44.jpg",
+      "caption": "STATE ORGANIZATIONS — Map of the World"
+    },
+    {
+      "key": "grasses",
+      "article": "GRASS'ES",
+      "volume": 4,
+      "leaf": 75,
+      "folio": 2576,
+      "file": "plates/v4-n75.jpg",
+      "caption": "SOME OF THE WILD GRASSES"
+    },
+    {
+      "key": "greece",
+      "article": "GREECE",
+      "volume": 4,
+      "leaf": 104,
+      "folio": 2605,
+      "file": "plates/v4-n104.jpg",
+      "caption": "THE GLORY THAT WAS GREECE"
+    },
+    {
+      "key": "halloffame",
+      "article": "HALL OF FAME",
+      "volume": 4,
+      "leaf": 170,
+      "folio": 2670,
+      "file": "plates/v4-n170.jpg",
+      "caption": "THE HALL OF FAME"
+    },
+    {
+      "key": "hopi",
+      "article": "HOPI",
+      "volume": 4,
+      "leaf": 334,
+      "folio": 2832,
+      "file": "plates/v4-n334.jpg",
+      "caption": "HOPI MAN AND WIFE"
+    },
+    {
+      "key": "horse",
+      "article": "HORSE",
+      "volume": 4,
+      "leaf": 342,
+      "folio": 2838,
+      "file": "plates/v4-n342.jpg",
+      "caption": "BRED IN OLD KENTUCKY"
+    },
+    {
+      "key": "horse",
+      "article": "HORSE",
+      "volume": 4,
+      "leaf": 343,
+      "folio": 2838,
+      "file": "plates/v4-n343.jpg",
+      "caption": "TWO FINE TYPES"
+    },
+    {
+      "key": "india",
+      "article": "INDIA",
+      "volume": 4,
+      "leaf": 452,
+      "folio": 2947,
+      "file": "plates/v4-n452.jpg",
+      "caption": "NATIVE LIFE IN INDIA"
+    },
+    {
+      "key": "indiansamerican",
+      "article": "INDIANS, American",
+      "volume": 4,
+      "leaf": 468,
+      "folio": 2962,
+      "file": "plates/v4-n468.jpg",
+      "caption": "NORTH AMERICAN INDIANS"
+    },
+    {
+      "key": "indiansamerican",
+      "article": "INDIANS, American",
+      "volume": 4,
+      "leaf": 474,
+      "folio": 2966,
+      "file": "plates/v4-n474.jpg",
+      "caption": "AN INDIAN ARTIST"
+    },
+    {
+      "key": "indiansamerican",
+      "article": "INDIANS, American",
+      "volume": 4,
+      "leaf": 475,
+      "folio": 2966,
+      "file": "plates/v4-n475.jpg",
+      "caption": "HELPING MOTHER"
+    },
+    {
+      "key": "indiansamerican",
+      "article": "INDIANS, American",
+      "volume": 4,
+      "leaf": 480,
+      "folio": 2970,
+      "file": "plates/v4-n480.jpg",
+      "caption": "BLACKFOOT INDIAN CAMP"
+    },
+    {
+      "key": "interiordecoration",
+      "article": "INTERIOR DECORATION",
+      "volume": 4,
+      "leaf": 527,
+      "folio": 3014,
+      "file": "plates/v4-n527.jpg",
+      "caption": "PRACTICE WORK IN HOME DECORATION"
+    },
+    {
+      "key": "iowa",
+      "article": "IOWA",
+      "volume": 4,
+      "leaf": 552,
+      "folio": 3039,
+      "file": "plates/v4-n552.jpg",
+      "caption": "IOWA"
+    },
+    {
+      "key": "italy",
+      "article": "ITALY",
+      "volume": 4,
+      "leaf": 594,
+      "folio": 3080,
+      "file": "plates/v4-n594.jpg",
+      "caption": "BEAUTIFUL LAKE GARDA"
+    },
+    {
+      "key": "japan",
+      "article": "JAPAN",
+      "volume": 4,
+      "leaf": 634,
+      "folio": 3118,
+      "file": "plates/v4-n634.jpg",
+      "caption": "TRULY A FAIRYLAND"
+    },
+    {
+      "key": "japan",
+      "article": "JAPAN",
+      "volume": 4,
+      "leaf": 635,
+      "folio": 3118,
+      "file": "plates/v4-n635.jpg",
+      "caption": "NEATH FROWNING FUJIYAMA"
+    },
+    {
+      "key": "japan",
+      "article": "JAPAN",
+      "volume": 4,
+      "leaf": 638,
+      "folio": 3121,
+      "file": "plates/v4-n638.jpg",
+      "caption": "JAPAN"
+    },
+    {
+      "key": "kansas",
+      "article": "KANSAS",
+      "volume": 4,
+      "leaf": 724,
+      "folio": 3207,
+      "file": "plates/v4-n724.jpg",
+      "caption": "KANSAS"
+    },
+    {
+      "key": "kentucky",
+      "article": "KENTUCKY",
+      "volume": 4,
+      "leaf": 744,
+      "folio": 3227,
+      "file": "plates/v4-n744.jpg",
+      "caption": "KENTUCKY"
+    },
+    {
+      "key": "languagesoftheworld",
+      "article": "LANGUAGES OF THE WORLD",
+      "volume": 4,
+      "leaf": 844,
+      "folio": 3326,
+      "file": "plates/v4-n844.jpg",
+      "caption": "COMMERCIAL LANGUAGES OF THE WORLD — Map of the World"
+    },
+    {
+      "key": "leaves",
+      "article": "LEAVES",
+      "volume": 4,
+      "leaf": 880,
+      "folio": 3361,
+      "file": "plates/v4-n880.jpg",
+      "caption": "VARIOUS KINDS OF LEAVES"
+    },
+    {
+      "key": "lincolnhighway",
+      "article": "LINCOLN HIGHWAY",
+      "volume": 5,
+      "leaf": 80,
+      "folio": 3448,
+      "file": "plates/v5-n80.jpg",
+      "caption": "ON THE LINCOLN HIGHWAY"
+    },
+    {
+      "key": "lincolnhighway",
+      "article": "LINCOLN HIGHWAY",
+      "volume": 5,
+      "leaf": 81,
+      "folio": 3448,
+      "file": "plates/v5-n81.jpg",
+      "caption": "ON THE LINCOLN HIGHWAY"
+    },
+    {
+      "key": "lobster",
+      "article": "LOB'STER",
+      "volume": 5,
+      "leaf": 106,
+      "folio": 3472,
+      "file": "plates/v5-n106.jpg",
+      "caption": "THE LOBSTER INDUSTRY"
+    },
+    {
+      "key": "lobster",
+      "article": "LOB'STER",
+      "volume": 5,
+      "leaf": 107,
+      "folio": 3472,
+      "file": "plates/v5-n107.jpg",
+      "caption": "SEED LOBSTERS"
+    },
+    {
+      "key": "locomotive",
+      "article": "LOCOMOTIVE",
+      "volume": 5,
+      "leaf": 112,
+      "folio": 3476,
+      "file": "plates/v5-n112.jpg",
+      "caption": "FIRST BUILT IN THE BRAIN OF MAN"
+    },
+    {
+      "key": "louisiana",
+      "article": "LOUISIANA",
+      "volume": 5,
+      "leaf": 154,
+      "folio": 3517,
+      "file": "plates/v5-n154.jpg",
+      "caption": "LOUISIANA"
+    },
+    {
+      "key": "mckinleywilliam",
+      "article": "McKINLEY, William",
+      "volume": 5,
+      "leaf": 209,
+      "folio": 3571,
+      "file": "plates/v5-n209.jpg",
+      "caption": "ADMINISTRATION OF McKINLEY 1897-1901"
+    },
+    {
+      "key": "maine",
+      "article": "MAINE",
+      "volume": 5,
+      "leaf": 240,
+      "folio": 3603,
+      "file": "plates/v5-n240.jpg",
+      "caption": "MAINE"
+    },
+    {
+      "key": "manitoba",
+      "article": "MANITOBA",
+      "volume": 5,
+      "leaf": 266,
+      "folio": 3629,
+      "file": "plates/v5-n266.jpg",
+      "caption": "MANITOBA"
+    },
+    {
+      "key": "maryland",
+      "article": "MARYLAND",
+      "volume": 5,
+      "leaf": 310,
+      "folio": 3673,
+      "file": "plates/v5-n310.jpg",
+      "caption": "MARYLAND"
+    },
+    {
+      "key": "mexico",
+      "article": "MEXICO",
+      "volume": 5,
+      "leaf": 406,
+      "folio": 3768,
+      "file": "plates/v5-n406.jpg",
+      "caption": "Map of Mexico"
+    },
+    {
+      "key": "michigan",
+      "article": "MICHIGAN",
+      "volume": 5,
+      "leaf": 424,
+      "folio": 3785,
+      "file": "plates/v5-n424.jpg",
+      "caption": "MICHIGAN"
+    },
+    {
+      "key": "minnesota",
+      "article": "MINNESOTA",
+      "volume": 5,
+      "leaf": 470,
+      "folio": 3831,
+      "file": "plates/v5-n470.jpg",
+      "caption": "MINNESOTA"
+    },
+    {
+      "key": "missouri",
+      "article": "MISSOURI",
+      "volume": 5,
+      "leaf": 498,
+      "folio": 3859,
+      "file": "plates/v5-n498.jpg",
+      "caption": "MISSOURI"
+    },
+    {
+      "key": "montana",
+      "article": "MONTANA",
+      "volume": 5,
+      "leaf": 546,
+      "folio": 3907,
+      "file": "plates/v5-n546.jpg",
+      "caption": "MONTANA"
+    },
+    {
+      "key": "immaculateconception",
+      "article": "IMMACULATE CONCEPTION",
+      "volume": 5,
+      "leaf": 648,
+      "folio": 4008,
+      "file": "plates/v5-n648.jpg",
+      "caption": "IMMACULATE CONCEPTION"
+    },
+    {
+      "key": "mushrooms",
+      "article": "MUSHROOMS",
+      "volume": 5,
+      "leaf": 656,
+      "folio": 4015,
+      "file": "plates/v5-n656.jpg",
+      "caption": "MUSHROOMS"
+    },
+    {
+      "key": "navy",
+      "article": "NAVY",
+      "volume": 5,
+      "leaf": 738,
+      "folio": 4096,
+      "file": "plates/v5-n738.jpg",
+      "caption": "THE \"ARIZONA\""
+    },
+    {
+      "key": "nebraska",
+      "article": "NEBRASKA",
+      "volume": 5,
+      "leaf": 746,
+      "folio": 4103,
+      "file": "plates/v5-n746.jpg",
+      "caption": "NEBRASKA"
+    },
+    {
+      "key": "newhampshire",
+      "article": "NEW HAMPSHIRE",
+      "volume": 5,
+      "leaf": 800,
+      "folio": 4157,
+      "file": "plates/v5-n800.jpg",
+      "caption": "NEW HAMPSHIRE"
+    },
+    {
+      "key": "newmexico",
+      "article": "NEW MEXICO",
+      "volume": 5,
+      "leaf": 818,
+      "folio": 4175,
+      "file": "plates/v5-n818.jpg",
+      "caption": "NEW MEXICO"
+    },
+    {
+      "key": "newyork",
+      "article": "NEW YORK",
+      "volume": 6,
+      "leaf": 16,
+      "folio": 4200,
+      "file": "plates/v6-n16.jpg",
+      "caption": "NEW YORK, THE EMPIRE STATE"
+    },
+    {
+      "key": "newzealand",
+      "article": "NEW ZEALAND",
+      "volume": 6,
+      "leaf": 35,
+      "folio": 4220,
+      "file": "plates/v6-n35.jpg",
+      "caption": "NEW ZEALAND, AWAY FROM THE CITIES"
+    },
+    {
+      "key": "northamerica",
+      "article": "NORTH AMERICA",
+      "volume": 6,
+      "leaf": 72,
+      "folio": 4256,
+      "file": "plates/v6-n72.jpg",
+      "caption": "PHYSICAL MAP OF NORTH AMERICA"
+    },
+    {
+      "key": "northamerica",
+      "article": "NORTH AMERICA",
+      "volume": 6,
+      "leaf": 73,
+      "folio": 4256,
+      "file": "plates/v6-n73.jpg",
+      "caption": "ECONOMIC MAP OF NORTH AMERICA"
+    },
+    {
+      "key": "northamerica",
+      "article": "NORTH AMERICA",
+      "volume": 6,
+      "leaf": 74,
+      "folio": 4256,
+      "file": "plates/v6-n74.jpg",
+      "caption": "VEGETATION MAP OF NORTH AMERICA"
+    },
+    {
+      "key": "northamerica",
+      "article": "NORTH AMERICA",
+      "volume": 6,
+      "leaf": 75,
+      "folio": 4256,
+      "file": "plates/v6-n75.jpg",
+      "caption": "POPULATION MAP OF NORTH AMERICA"
+    },
+    {
+      "key": "northamerica",
+      "article": "NORTH AMERICA",
+      "volume": 6,
+      "leaf": 77,
+      "folio": 4256,
+      "file": "plates/v6-n77.jpg",
+      "caption": "POLITICAL MAP OF NORTH AMERICA"
+    },
+    {
+      "key": "northcarolina",
+      "article": "NORTH CAROLINA",
+      "volume": 6,
+      "leaf": 84,
+      "folio": 4262,
+      "file": "plates/v6-n84.jpg",
+      "caption": "NORTH CAROLINA"
+    },
+    {
+      "key": "northmen",
+      "article": "NORTHMEN",
+      "volume": 6,
+      "leaf": 97,
+      "folio": 4275,
+      "file": "plates/v6-n97.jpg",
+      "caption": "THE NORTHMEN"
+    },
+    {
+      "key": "norway",
+      "article": "NORWAY",
+      "volume": 6,
+      "leaf": 106,
+      "folio": 4284,
+      "file": "plates/v6-n106.jpg",
+      "caption": "NORWAY"
+    },
+    {
+      "key": "oceania",
+      "article": "OCEANIA",
+      "volume": 6,
+      "leaf": 159,
+      "folio": 4336,
+      "file": "plates/v6-n159.jpg",
+      "caption": "OCEANIA AND THE PACIFIC"
+    },
+    {
+      "key": "orchestra",
+      "article": "ORCHESTRA",
+      "volume": 6,
+      "leaf": 224,
+      "folio": 4398,
+      "file": "plates/v6-n224.jpg",
+      "caption": "HEARD IN THE ORCHESTRA"
+    },
+    {
+      "key": "oregon",
+      "article": "OREGON",
+      "volume": 6,
+      "leaf": 232,
+      "folio": 4406,
+      "file": "plates/v6-n232.jpg",
+      "caption": "OREGON"
+    },
+    {
+      "key": "oyster",
+      "article": "OYSTER",
+      "volume": 6,
+      "leaf": 266,
+      "folio": 4440,
+      "file": "plates/v6-n266.jpg",
+      "caption": "THE OYSTER INDUSTRY"
+    },
+    {
+      "key": "panamacanal",
+      "article": "PANAMA CANAL",
+      "volume": 6,
+      "leaf": 301,
+      "folio": 4472,
+      "file": "plates/v6-n301.jpg",
+      "caption": "ISOCHRONIC CHARTS"
+    },
+    {
+      "key": "panamacanal",
+      "article": "PANAMA CANAL",
+      "volume": 6,
+      "leaf": 302,
+      "folio": 4472,
+      "file": "plates/v6-n302.jpg",
+      "caption": "ISOCHRONIC CHARTS"
+    },
+    {
+      "key": "pearl",
+      "article": "PEARL",
+      "volume": 6,
+      "leaf": 375,
+      "folio": 4542,
+      "file": "plates/v6-n375.jpg",
+      "caption": "PEARL DIVERS"
+    },
+    {
+      "key": "pennsylvania",
+      "article": "PENNSYLVANIA",
+      "volume": 6,
+      "leaf": 402,
+      "folio": 4568,
+      "file": "plates/v6-n402.jpg",
+      "caption": "PENNSYLVANIA"
+    },
+    {
+      "key": "philadelphia",
+      "article": "PHILADELPHIA",
+      "volume": 6,
+      "leaf": 458,
+      "folio": 4624,
+      "file": "plates/v6-n458.jpg",
+      "caption": "AN AMERICAN SHRINE"
+    },
+    {
+      "key": "philadelphia",
+      "article": "PHILADELPHIA",
+      "volume": 6,
+      "leaf": 459,
+      "folio": 4624,
+      "file": "plates/v6-n459.jpg",
+      "caption": "CONGRESS HALL"
+    },
+    {
+      "key": "philippine",
+      "article": "PHILIPPINE",
+      "volume": 6,
+      "leaf": 468,
+      "folio": 4632,
+      "file": "plates/v6-n468.jpg",
+      "caption": "PHILIPPINE ISLANDS"
+    },
+    {
+      "key": "physicalculture",
+      "article": "PHYSICAL CULTURE",
+      "volume": 6,
+      "leaf": 489,
+      "folio": 4653,
+      "file": "plates/v6-n489.jpg",
+      "caption": "EXERCISES IN PHYSICAL CULTURE"
+    },
+    {
+      "key": "physicalculture",
+      "article": "PHYSICAL CULTURE",
+      "volume": 6,
+      "leaf": 490,
+      "folio": 4653,
+      "file": "plates/v6-n490.jpg",
+      "caption": "EXERCISES IN PHYSICAL CULTURE"
+    },
+    {
+      "key": "pine",
+      "article": "PINE",
+      "volume": 6,
+      "leaf": 513,
+      "folio": 4677,
+      "file": "plates/v6-n513.jpg",
+      "caption": "THE PINES"
+    },
+    {
+      "key": "pineapple",
+      "article": "PINE'APPLE",
+      "volume": 6,
+      "leaf": 516,
+      "folio": 4680,
+      "file": "plates/v6-n516.jpg",
+      "caption": "PINEAPPLES"
+    },
+    {
+      "key": "pineapple",
+      "article": "PINE'APPLE",
+      "volume": 6,
+      "leaf": 517,
+      "folio": 4680,
+      "file": "plates/v6-n517.jpg",
+      "caption": "PINEAPPLES!"
+    },
+    {
+      "key": "poland",
+      "article": "PO'LAND",
+      "volume": 6,
+      "leaf": 560,
+      "folio": 4722,
+      "file": "plates/v6-n560.jpg",
+      "caption": "THE PARTITIONS OF POLAND"
+    },
+    {
+      "key": "pulmotor",
+      "article": "PUL'MOTOR",
+      "volume": 6,
+      "leaf": 706,
+      "folio": 4868,
+      "file": "plates/v6-n706.jpg",
+      "caption": "THE PULMOTOR"
+    },
+    {
+      "key": "railroad",
+      "article": "RAILROAD",
+      "volume": 6,
+      "leaf": 758,
+      "folio": 4919,
+      "file": "plates/v6-n758.jpg",
+      "caption": "THE STORY OF TRAVEL"
+    },
+    {
+      "key": "raphaelsanti",
+      "article": "RAPHAEL SANTI",
+      "volume": 6,
+      "leaf": 770,
+      "folio": 4930,
+      "file": "plates/v6-n770.jpg",
+      "caption": "SISTINE MADONNA"
+    },
+    {
+      "key": "rattan",
+      "article": "RATTAN'",
+      "volume": 6,
+      "leaf": 775,
+      "folio": 4932,
+      "file": "plates/v6-n775.jpg",
+      "caption": "RATTAN"
+    },
+    {
+      "key": "rembrandt",
+      "article": "REMBRANDT",
+      "volume": 6,
+      "leaf": 812,
+      "folio": 4968,
+      "file": "plates/v6-n812.jpg",
+      "caption": "THE NIGHT WATCH"
+    },
+    {
+      "key": "rice",
+      "article": "RICE",
+      "volume": 6,
+      "leaf": 852,
+      "folio": 5006,
+      "file": "plates/v6-n852.jpg",
+      "caption": "THE STORY OF RICE"
+    },
+    {
+      "key": "rice",
+      "article": "RICE",
+      "volume": 6,
+      "leaf": 853,
+      "folio": 5006,
+      "file": "plates/v6-n853.jpg",
+      "caption": "THE STORY OF RICE"
+    },
+    {
+      "key": "rice",
+      "article": "RICE",
+      "volume": 6,
+      "leaf": 854,
+      "folio": 5006,
+      "file": "plates/v6-n854.jpg",
+      "caption": "THE STORY OF RICE"
+    },
+    {
+      "key": "rice",
+      "article": "RICE",
+      "volume": 6,
+      "leaf": 855,
+      "folio": 5006,
+      "file": "plates/v6-n855.jpg",
+      "caption": "THE STORY OF RICE"
+    },
+    {
+      "key": "roosevelt",
+      "article": "ROOSEVELT",
+      "volume": 7,
+      "leaf": 72,
+      "folio": 5072,
+      "file": "plates/v7-n72.jpg",
+      "caption": "ROOSEVELT'S ADMINISTRATION 1901-1909"
+    },
+    {
+      "key": "rubberandrubbermanufacture",
+      "article": "RUBBER AND RUBBER MANUFACTURE",
+      "volume": 7,
+      "leaf": 96,
+      "folio": 5096,
+      "file": "plates/v7-n96.jpg",
+      "caption": "IN A RUBBER FOREST"
+    },
+    {
+      "key": "rubberandrubbermanufacture",
+      "article": "RUBBER AND RUBBER MANUFACTURE",
+      "volume": 7,
+      "leaf": 97,
+      "folio": 5096,
+      "file": "plates/v7-n97.jpg",
+      "caption": "TAPPING RUBBER TREES"
+    },
+    {
+      "key": "theflightintoegypt",
+      "article": "THE FLIGHT INTO EGYPT",
+      "volume": 7,
+      "leaf": 100,
+      "folio": 5098,
+      "file": "plates/v7-n100.jpg",
+      "caption": "THE FLIGHT INTO EGYPT"
+    },
+    {
+      "key": "russia",
+      "article": "RUSSIA",
+      "volume": 7,
+      "leaf": 124,
+      "folio": 5120,
+      "file": "plates/v7-n124.jpg",
+      "caption": "RUSSIA"
+    },
+    {
+      "key": "sheep",
+      "article": "SHEEP",
+      "volume": 7,
+      "leaf": 344,
+      "folio": 5340,
+      "file": "plates/v7-n344.jpg",
+      "caption": "SHEEP"
+    },
+    {
+      "key": "signaling",
+      "article": "SIG'NALING",
+      "volume": 7,
+      "leaf": 383,
+      "folio": 5377,
+      "file": "plates/v7-n383.jpg",
+      "caption": "SIGNALING"
+    },
+    {
+      "key": "silk",
+      "article": "SILK",
+      "volume": 7,
+      "leaf": 388,
+      "folio": 5382,
+      "file": "plates/v7-n388.jpg",
+      "caption": "SILKWORMS AND COCOONS"
+    },
+    {
+      "key": "silk",
+      "article": "SILK",
+      "volume": 7,
+      "leaf": 389,
+      "folio": 5382,
+      "file": "plates/v7-n389.jpg",
+      "caption": "IN AN AMERICAN SILK MILL"
+    },
+    {
+      "key": "silk",
+      "article": "SILK",
+      "volume": 7,
+      "leaf": 390,
+      "folio": 5382,
+      "file": "plates/v7-n390.jpg",
+      "caption": "AMERICAN SILK MILL"
+    },
+    {
+      "key": "silk",
+      "article": "SILK",
+      "volume": 7,
+      "leaf": 391,
+      "folio": 5382,
+      "file": "plates/v7-n391.jpg",
+      "caption": "SILK CULTURE"
+    },
+    {
+      "key": "southamerica",
+      "article": "SOUTH AMERICA",
+      "volume": 7,
+      "leaf": 458,
+      "folio": 5448,
+      "file": "plates/v7-n458.jpg",
+      "caption": "PHYSICAL MAP OF SOUTH AMERICA"
+    },
+    {
+      "key": "southamerica",
+      "article": "SOUTH AMERICA",
+      "volume": 7,
+      "leaf": 459,
+      "folio": 5448,
+      "file": "plates/v7-n459.jpg",
+      "caption": "ECONOMIC MAP OF SOUTH AMERICA"
+    },
+    {
+      "key": "southamerica",
+      "article": "SOUTH AMERICA",
+      "volume": 7,
+      "leaf": 460,
+      "folio": 5448,
+      "file": "plates/v7-n460.jpg",
+      "caption": "VEGETATION MAP OF SOUTH AMERICA"
+    },
+    {
+      "key": "southamerica",
+      "article": "SOUTH AMERICA",
+      "volume": 7,
+      "leaf": 461,
+      "folio": 5448,
+      "file": "plates/v7-n461.jpg",
+      "caption": "POPULATION MAP OF SOUTH AMERICA"
+    },
+    {
+      "key": "southamerica",
+      "article": "SOUTH AMERICA",
+      "volume": 7,
+      "leaf": 463,
+      "folio": 5448,
+      "file": "plates/v7-n463.jpg",
+      "caption": "POLITICAL MAP OF SOUTH AMERICA"
+    },
+    {
+      "key": "southcarolina",
+      "article": "SOUTH CAROLINA",
+      "volume": 7,
+      "leaf": 474,
+      "folio": 5458,
+      "file": "plates/v7-n474.jpg",
+      "caption": "SOUTH CAROLINA"
+    },
+    {
+      "key": "spain",
+      "article": "SPAIN",
+      "volume": 7,
+      "leaf": 490,
+      "folio": 5474,
+      "file": "plates/v7-n490.jpg",
+      "caption": "SPAIN"
+    },
+    {
+      "key": "sugarcane",
+      "article": "SUGAR CANE",
+      "volume": 7,
+      "leaf": 632,
+      "folio": 5616,
+      "file": "plates/v7-n632.jpg",
+      "caption": "SUGAR INDUSTRY"
+    },
+    {
+      "key": "sugarcane",
+      "article": "SUGAR CANE",
+      "volume": 7,
+      "leaf": 633,
+      "folio": 5616,
+      "file": "plates/v7-n633.jpg",
+      "caption": "SUGAR INDUSTRY"
+    },
+    {
+      "key": "sugarcane",
+      "article": "SUGAR CANE",
+      "volume": 7,
+      "leaf": 634,
+      "folio": 5616,
+      "file": "plates/v7-n634.jpg",
+      "caption": "BEET SUGAR"
+    },
+    {
+      "key": "sugarcane",
+      "article": "SUGAR CANE",
+      "volume": 7,
+      "leaf": 635,
+      "folio": 5616,
+      "file": "plates/v7-n635.jpg",
+      "caption": "MAKING LOAF SUGAR"
+    },
+    {
+      "key": "sweden",
+      "article": "SWEDEN",
+      "volume": 7,
+      "leaf": 666,
+      "folio": 5646,
+      "file": "plates/v7-n666.jpg",
+      "caption": "SWEDEN"
+    },
+    {
+      "key": "switzerland",
+      "article": "SWIT'ZERLAND",
+      "volume": 7,
+      "leaf": 682,
+      "folio": 5662,
+      "file": "plates/v7-n682.jpg",
+      "caption": "SWITZERLAND"
+    },
+    {
+      "key": "taftwilliamhoward",
+      "article": "TAFT, William Howard",
+      "volume": 7,
+      "leaf": 702,
+      "folio": 5682,
+      "file": "plates/v7-n702.jpg",
+      "caption": "TAFT'S ADMINISTRATION 1909-1913"
+    },
+    {
+      "key": "tea",
+      "article": "TEA",
+      "volume": 7,
+      "leaf": 742,
+      "folio": 5722,
+      "file": "plates/v7-n742.jpg",
+      "caption": "IN SOUTHERN INDIA"
+    },
+    {
+      "key": "tea",
+      "article": "TEA",
+      "volume": 7,
+      "leaf": 743,
+      "folio": 5722,
+      "file": "plates/v7-n743.jpg",
+      "caption": "IN CEYLON"
+    },
+    {
+      "key": "tea",
+      "article": "TEA",
+      "volume": 7,
+      "leaf": 744,
+      "folio": 5722,
+      "file": "plates/v7-n744.jpg",
+      "caption": "IN FORMOSA"
+    },
+    {
+      "key": "tea",
+      "article": "TEA",
+      "volume": 7,
+      "leaf": 746,
+      "folio": 5722,
+      "file": "plates/v7-n746.jpg",
+      "caption": "PICKING TEA IN JAPAN"
+    },
+    {
+      "key": "tea",
+      "article": "TEA",
+      "volume": 7,
+      "leaf": 747,
+      "folio": 5722,
+      "file": "plates/v7-n747.jpg",
+      "caption": "IN THE ISLAND OF FORMOSA"
+    },
+    {
+      "key": "tea",
+      "article": "TEA",
+      "volume": 7,
+      "leaf": 748,
+      "folio": 5722,
+      "file": "plates/v7-n748.jpg",
+      "caption": "IN INDIA"
+    },
+    {
+      "key": "tea",
+      "article": "TEA",
+      "volume": 7,
+      "leaf": 749,
+      "folio": 5722,
+      "file": "plates/v7-n749.jpg",
+      "caption": "IN JAPAN"
+    },
+    {
+      "key": "tennessee",
+      "article": "TENNESSEE",
+      "volume": 7,
+      "leaf": 778,
+      "folio": 5750,
+      "file": "plates/v7-n778.jpg",
+      "caption": "TENNESSEE"
+    },
+    {
+      "key": "texas",
+      "article": "TEXAS",
+      "volume": 7,
+      "leaf": 800,
+      "folio": 5773,
+      "file": "plates/v7-n800.jpg",
+      "caption": "TEXAS"
+    },
+    {
+      "key": "toys",
+      "article": "TOYS",
+      "volume": 8,
+      "leaf": 52,
+      "folio": 5852,
+      "file": "plates/v8-n52.jpg",
+      "caption": "CHILDREN'S TOYS"
+    },
+    {
+      "key": "tractionengine",
+      "article": "TRACTION ENGINE",
+      "volume": 8,
+      "leaf": 56,
+      "folio": 5854,
+      "file": "plates/v8-n56.jpg",
+      "caption": "THE TRACTOR"
+    },
+    {
+      "key": "turkey",
+      "article": "TURKEY",
+      "volume": 8,
+      "leaf": 116,
+      "folio": 5913,
+      "file": "plates/v8-n116.jpg",
+      "caption": "TURKEY"
+    },
+    {
+      "key": "turnerjosephmallord17751851",
+      "article": "TUR'NER, Joseph Mallord (1775-1851)",
+      "volume": 8,
+      "leaf": 122,
+      "folio": 5918,
+      "file": "plates/v8-n122.jpg",
+      "caption": "THE FIGHTING TEMERAIRE"
+    },
+    {
+      "key": "unitedstatesofamerica",
+      "article": "UNITED STATES OF AMERICA",
+      "volume": 8,
+      "leaf": 151,
+      "folio": 5944,
+      "file": "plates/v8-n151.jpg",
+      "caption": "Map of the United States"
+    },
+    {
+      "key": "unitedstatesofamerica",
+      "article": "UNITED STATES OF AMERICA",
+      "volume": 8,
+      "leaf": 187,
+      "folio": 5976,
+      "file": "plates/v8-n187.jpg",
+      "caption": "FLAGS OF THE STATES"
+    },
+    {
+      "key": "unitedstatesofamerica",
+      "article": "UNITED STATES OF AMERICA",
+      "volume": 8,
+      "leaf": 188,
+      "folio": 5976,
+      "file": "plates/v8-n188.jpg",
+      "caption": "FLAGS OF THE STATES"
+    },
+    {
+      "key": "vatican",
+      "article": "VATICAN",
+      "volume": 8,
+      "leaf": 252,
+      "folio": 6039,
+      "file": "plates/v8-n252.jpg",
+      "caption": "TWO VIEWS OF VATICAN AND GARDENS"
+    },
+    {
+      "key": "vermont",
+      "article": "VERMONT",
+      "volume": 8,
+      "leaf": 278,
+      "folio": 6065,
+      "file": "plates/v8-n278.jpg",
+      "caption": "VERMONT"
+    },
+    {
+      "key": "virginia",
+      "article": "VIRGINIA",
+      "volume": 8,
+      "leaf": 310,
+      "folio": 6097,
+      "file": "plates/v8-n310.jpg",
+      "caption": "VIRGINIA"
+    },
+    {
+      "key": "warship",
+      "article": "WAR'SHIP",
+      "volume": 8,
+      "leaf": 396,
+      "folio": 6183,
+      "file": "plates/v8-n396.jpg",
+      "caption": "BATTLESHIP DEVELOPMENT"
+    },
+    {
+      "key": "wilsonthomaswoodrow1856",
+      "article": "WILSON, [Thomas] Woodrow (1856- )",
+      "volume": 8,
+      "leaf": 518,
+      "folio": 6305,
+      "file": "plates/v8-n518.jpg",
+      "caption": "WILSON'S ADMINISTRATIONS 1913-1921"
+    },
+    {
+      "key": "wisconsin",
+      "article": "WISCONSIN",
+      "volume": 8,
+      "leaf": 548,
+      "folio": 6335,
+      "file": "plates/v8-n548.jpg",
+      "caption": "WISCONSIN"
+    },
+    {
+      "key": "wyoming",
+      "article": "WYOMING",
+      "volume": 8,
+      "leaf": 585,
+      "folio": 6372,
+      "file": "plates/v8-n585.jpg",
+      "caption": "WYOMING"
+    },
+    {
+      "key": "yellowstonenationalpark",
+      "article": "YEL'LOWSTONE NATIONAL PARK",
+      "volume": 8,
+      "leaf": 602,
+      "folio": 6388,
+      "file": "plates/v8-n602.jpg",
+      "caption": "IN YELLOWSTONE NATIONAL PARK"
+    },
+    {
+      "key": "yosemite",
+      "article": "YOSEMITE",
+      "volume": 8,
+      "leaf": 613,
+      "folio": 6396,
+      "file": "plates/v8-n613.jpg",
+      "caption": "IN YOSEMITE PARK"
+    }
+  ]
+}

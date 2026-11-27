@@ -1,0 +1,24 @@
+{
+  "title": "The World Book",
+  "edition": "1st edition, 1917-1918, 8 volumes",
+  "years": "1917-1918",
+  "volumes": 8,
+  "articles": 11405,
+  "words": 4463304,
+  "letters": 26,
+  "corrections_note": "Correction counts were reported per volume on different counting bases (engine applications vs numbered items) and are not summed into one number here; see corrections.md in the reference folder for the full per-volume lists. Headword corrections alone: vol. 1: 128; vol. 2: 183; vol. 3: 200; vol. 4: 66; vol. 5: 110; vol. 6: 222; vol. 7: 258; vol. 8: 72.",
+  "source": "HathiTrust record 002787635; Internet Archive first-edition scans worldbookorganiz01unse-08unse (Hanson-Roach-Fowler Company, Chicago, 1917-1918). Editor-in-chief M. V. O'Shea; editors Ellsworth D. Foster and George H. Locke. All 8 title pages read as images (vols. 1-7 dated 1917, vol. 8 dated 1918). The 1918 ten-volume printing is a different printing and was used only as a second-copy reading aid, never as a source of text or page numbers.",
+  "pages_note": "Article page numbers are the exact printed folios where the leafmap could anchor them. Folios run continuously 1-6420 across the 8 volumes, plus the vol. 8 index to 6528 (index entries excluded). Two entries have no printed folio (plate-leaf feature articles): IMMACULATE CONCEPTION (vol. 5) and THE FLIGHT INTO EGYPT (vol. 7).",
+  "key_note": "Keys are lowercase with non-alphanumerics stripped, as in the Britannica/Chambers's/Catholic/New International/Collier's builds. Leading digits are stripped from the KEY only (fused folio numbers); the display headword is kept verbatim. Headword stress apostrophes are kept as printed (e.g. DAN'DELION).",
+  "honest_limits": "Folios 4191-4192: no printed folio in either volume (a numbering gap, not a content gap; no article text is missing). Printer-error folios 2334/2335 (vol. 3) are the book's own misnumbering, handled as printed. Second-copy limits: vol. 3 from ESKIMO (folio 2075) onward and vol. 4 GUM-LEMAY (folios ~2641-3376) have no second full-text copy; vols. 1, 2, 5 have no second full-text copy (HathiTrust Michigan copies are page images only). Proofread coverage is partial by design (see report.md). Remaining garbles live mostly in tables, diagrams and captions. Book-order exceptions are kept as printed (JOHN THE BAPTIST before JOHNSON; MONROE, James before MONROE; 25 out-of-order pairs in vol. 5). Vol. 6 has three leaves unavailable from archive.org (persistent 404): 325 (PARIS), 506 (PI'KA), 818 (REPRESENTATIVES, HOUSE OF) — their openings were repaired mechanically and are logged as unverified. Location-map captions are left as printed. Plate-leaf text is excluded from entries (standing practice), except the two null-page feature articles above and vol. 5's MEXICO 'AREA AND POPULATION' table. The AFRICA article's 'Welsh-American, Henry M. Stanley' sentence was rejoined across the two-page OUTLINE AND QUESTIONS insert after a page-image check; the outline block sits at the end of the entry (see work/africa-fix.md). PLATES: this site carries the full-page plate leaves (maps, portraits, full-page pictures) as web images, reduced in size for the web; small in-text figures are NOT included. 245 plates, 50,075,749 bytes total (longest side max 1200 px, JPEG quality 82). The vol. 8 Wilson plate (leaf 518, folio 6305, 'WILSON'S ADMINISTRATIONS / 1913-1921') postdates 1918 — the HathiTrust check of the true 1918 plate could not be completed (curl blocked); the IA 8-volume plate is shown and the anomaly is logged in the plate log. GAP-FILL (2026-11-27): 66 articles the original parse had swept into neighbouring entries — including FLORIDA, NORWAY, SWEDEN, KENTUCKY, PENNSYLVANIA, SOUTH CAROLINA, COAL, DRAMA, RAILROAD, SILK, FLOWERS, PHYSICAL CULTURE, RUBBER AND RUBBER MANUFACTURE, ENGLAND and Woodrow WILSON — were recovered from the same-edition leaf text and page images and added; count 11,339 to 11,405. See gap-fill2/gap-fill2-report.md. Not recovered: the NORWAY and POLK respellings (IA page images corrupt server-side).",
+  "per_volume": {
+    "1": 1269,
+    "2": 1472,
+    "3": 1474,
+    "4": 1688,
+    "5": 1393,
+    "6": 1454,
+    "7": 1586,
+    "8": 1069
+  }
+}
